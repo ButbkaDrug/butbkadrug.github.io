@@ -1,31 +1,31 @@
 +++
 date = '2026-12-03T09:12:17+04:00'
-draft = true
+draft = false
 title = '2026 Advent Hope'
 +++
 
 ### GREETINGS
-Greeting church, hopefully you're doing well and rainy season doesn't suck all the life from you. We are about to study the word of God together. As we usually do. But, I gotta warn you that today we are breaking all the rules... If you are new here, and don't know what I mean. Typically we're going though the bible verse by verse, chapter after chapter. Exploring what the Lord have for us.
+Greeting church, hopefully you're doing well today and rainy season doesn't suck all the life from you. We are about to meditate on God's word together. As we usually do. But, I gotta warn you that this time we are breaking all the rules... If you are new here, and don't know what I mean. Typically we're going though the bible verse by verse, chapter after chapter. Exploring what the Lord have for us.
 
-But this week something went wrong. I was stuck between two opposing directions. On one hand it would be great to finish with Colossians as we have just a tiny bit left there.
+But this week however something went wrong. I was stuck between two opposing directions. On one hand it would be great to finish with Colossians as we have just a tiny bit left there.
 
-On the other hand December is already started. And we as fellowship kinda adopted this tradition of having a series of "Advent sermons" leading up to Christmas. Which hopefully helps us to tune out of the routine of the daily life and concentrate on Christ more.
+On the other hand December is already here. And we as fellowship kinda adopted this tradition of having a series of "Advent sermons" leading up to Christmas. Which hopefully helps us to tune out of the routine of the daily life and concentrate on Christ some more.
 
 ...
 
-So, after a quick battle with myself which I lost. I picked the "Advent" route and left remaining of Colossians for later. I don't know which option you prefer. But ether way, I'm sorry or congratulations. Today we gonna have our first ADVENT "sermon". Or if not sermon, then at least a discussion.
+So, after a quick battle with myself which I lost. I picked the "Advent" route and left remaining of Colossians for later. I don't know which option you'd prefer. But ether way, I'm sorry or congratulations. Today we gonna have our first ADVENT "sermon". Or maybe not even a sermon, but more of a discussion.
 
 ### What is advent
 Before we will talk about the actual topic. I feel like we need to remind ourselves what is "Advent".
 
-Not all of us was grew up participating in Advent. And some of us might be completely clueless of what is it all together. I was like that myself a couple of year ago.
+Not all of us was grew up participating in Advent. And some of us might be completely clueless of what is it all together. I was like that myself a couple of year ago. I knew the word, but not so much what is actually about.
 
-The other thing is that even if you have an idea of what ADVENT is. The meaning behind the whole thing have changed over time. It become much less *CHRISTIANIZED* and much more *COMMERCIALIZED*. If that makes sense.
+The other thing is that even if you HAVE an idea of what ADVENT is. The meaning behind the whole thing have changed over time. It become much less *CHRISTIANIZED* and much more *COMMERCIALIZED*. If that makes sense.
 
 So, i think it will be helpful for all of us to revisit the origin of this tradition.
 
 ### DEFINITION
-The word **ADVENT** originally comes from Latin. "*ADVENTUS*" — meaning arrival or coming. It was nothing special, just a regular everyday word. Eventually "*adventus*" or "*advent*" became a term in Christian circles. As more and more communities adopted the practice of spending few weeks before Christmas in a special way. We don't know exactly when it happened but, it's documented that as early as in 4th century(AD of course) Christian communities already "participated" in advent. Even though original meaning, and practices were quite different from today's.
+The word **ADVENT** originally comes from Latin. "*ADVENTUS*" — meaning arrival or coming. It was nothing special, just a regular everyday word. Eventually "*adventus*" or "*advent*" became a term in Christian circles. As more and more communities adopted the practice of spending few weeks before Christmas in a special way. We don't know exactly when it happened but, it's documented that as early as in the 4th century(AD of course) Christian communities already "participated" in advent. Even though original meaning, and practices were quite different from today's.
 
 ### TODAY
 Today for many people **Advent** is primarily associated with the festive season:
@@ -39,51 +39,53 @@ New Year, Santa Clause and Christmas all blended together into one big thing. Ba
 
 It's not very much "Christ centered" anymore. Most of the time this tradition fails to fulfill it's purpose this days.
 
-
 ...
 
 ### ORIGINALLY
-Let's have a look now on what was the original idea.
+If we would have a look on what was the original idea. We'd see that:
 
 Originally **ADVENT** was about **anticipation** of **ARRIVAL** of Christ the savior.
 
-Yes, people still anticipated and prepared to celebrate the **BIRTH** of Christ. This part became fairly well known. But there is more to it that this. The other side of the ADVENT is **anticipation** of **Christ's return**.  Of His second ARRIVAL!
+People anticipated and prepared to celebrate the **BIRTH** of Christ. And this part became fairly well known. But there is more to it that just this.
+
+The other side of the ADVENT is **anticipation** of **Christ's return**.  Anticipation of His second ARRIVAL!
 
 ...
 
-This is much less known side of the advent. Did you know about it? I was ignorant of it right until last week! And I feel like most of the Christian world just as myself didn't know or forgot about it.
+This is much less known side of the advent. Did you know about it? I was ignorant of it right until last week! I feel like big portion of the Christian world, just as myself, do not know or choose not to think about it. More I thought of it more it appeared to me that the **SECOND ARRIVAL** of Jesus should be the **MAIN ADVENT** we all anticipate and prepare for.
 
-I'd that the **SECOND COMING**  is the MAIN ADVENT we should anticipate and prepare for.
+### ORIGINAL PRACTICES
+Back in the day participation in ADVENT was about FASTING, PRAYERS and REPENTANCE. It was about ANTICIPATION and WAITING. Keep the **WAITING** part in your mind, it will be important a bit later.
 
-Back in the day participating in ADVENT was about FASTING, PRAYERS and REPENTANCE. It was about ANTICIPATION, WAITING. It was not only about celebrating the **PAST**. It was also about preparation for the **FUTURE**.
+ADVENT was not only about celebrating the **PAST**. It was also about preparation for the **FUTURE**.
 
 ### IRONY
 It's a bit ironic really that a tradition that involved restraint, fasting and awaiting became associated with daily treats, consumption and material gifts. Isn't it?
 
 ### ORIGINAL
-So, this year I wanted to encourage us to "comeback to the roots" as we say. To remind ourselves that the ADVENT is not only about our glories PAST, but it is as much, if not more about the incredible FUTURE.
+So, this year I wanted to encourage us to "comeback to the roots" so to speak. To remind ourselves that the ADVENT is not only about our glories **PAST**, but it is as much, if not more about the incredible **FUTURE** ahead of us.
 
-I invite you to spend December of 2026 in anticipation. Not only to celebrate the BIRTH of Christ. You know, holidays, presents and all other goodies that comes with that. But also in anticipation of His second ADVENT\ARRIVAL.
+I invite you to spend December of 2026 in anticipation. Not only of celebration of the BIRTH of Christ. With holidays, presents and all other goodies that comes with it. But also in anticipation of His second **ADVENT**\ARRIVAL.
 
 ...
 
 ### REAL
-This is something that's on my mind for quite sometimes now. And today I want to share it with you too.
+This topic was on my mind for quite sometime now. And today I would use the opportunity to share it with you.
 
-If we will be real for a minute. You know, if we will be complete honest. I think many if not majority of us can admit that we don't really live anticipating Jesus to return during our lifetime... Not really, no. 
+If we will be real for a minute. You know, if we will be complete honest. I think many if not majority of us can admit that we don't really live anticipating the return of Jesus during our lifetime... Not really. Definitely not as much as past generations of Christians. 
 
-We all believe that it's possible. At least we should. But do you really LIVE as if it's gonna happen?
+We all believe that it's possible(hopefully). At least we should. But do we actually LIVE as if it's gonna happen? Ask yourself that.
 
 ...
 
-Or maybe, just maybe it's the other way around? Maybe we hope He will NOT return for another X number years?
+Or maybe, just maybe the opposite is more true? Maybe we hope it will NOT happen for another X number years?
 
-I have a feeling that often we live our life as if that's the only life we'll ever have. As if that's the main thing.
+Let me rephrase that in a less provoking manner. I have a feeling that often we live our life as if that's the only life we'll ever have. As if THAT'S the main thing.
 
-As if our life is the actual movie. And the afterlife is more like "credential section" at the end of the move. Part that is always there, but no one wanna watch it.
+If I would compare it with a film. Then our present life would be an actual movie. And the afterlife is more of a "credential section" at the end. It always there, but no one ever watch it.
 
 ### REMIND 
-That's why I want to use this time to remind ourselves that it's movie is not over yet.  Jesus is still coming back. So, we are yet to see the most exiting part.
+That's why I want to use this time to remind ourselves that this is not true at all. That the movie is not over yet. The best part is yet to come. Jesus is still to make a bit come back. So, we are yet to see the most exiting part.
 
 I know that talks about his second ADVENT might make you feel uncomfortable, cause fear and anxiety. Especially when we start talking about what is to happen before His coming. May be that's why we prefer not to think about it.
 
